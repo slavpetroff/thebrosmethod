@@ -1,0 +1,5 @@
+.claude/
+.yolo-telemetry.db
+.tokensave/
+.codegraph/
+.DS_Store
