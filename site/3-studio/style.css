@@ -55,7 +55,8 @@ h3 { font-size: 26px; font-weight: 400; }
   padding: 14px var(--pad) var(--pad);
   background: var(--black); color: #fff;
 }
-.hero-photo { position: absolute; inset: 0; z-index: -2; object-position: 50% 22%; }
+.hero picture { position: absolute; inset: 0; z-index: -2; }
+.hero-photo { object-position: 50% 22%; }
 .hero::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
