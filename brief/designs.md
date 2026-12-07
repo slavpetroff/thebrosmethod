@@ -19,6 +19,8 @@ reference's brand, name or photos is copied.
   `id="calc-out"` holding the empty-result line. The script fills `#calc-out` with five
   `<div class="calc-row"><span>label</span><strong>number<small> unit</small></strong></div>`; style `.calc-row`.
 - The contact form: `<form id="contact">` with a submit button and `<p id="contact-out">` (empty).
+- Fills the full width of the screen: no page wrapper has a `max-width`. Above 1600 px
+  `site.js` scales the whole page up in proportion (`zoom`, and `--z` for a hero height).
 - Works from 360 px to 1600 px wide with no sideways scroll. Every `img` has `alt`, and
   `loading="lazy"` below the hero. Text on a photo stays readable (a dark veil where needed).
   Motion stops under `prefers-reduced-motion`.

@@ -22,7 +22,7 @@ h1, h2, h3, p, figure, blockquote, dl, dd, fieldset { margin: 0; padding: 0; bor
 .dark :focus-visible, .cta:focus-visible, #contact :focus-visible, .footer :focus-visible { outline-color: #fff; }
 
 /* Page frame and guide lines */
-.page { position: relative; max-width: 1600px; margin: 0 auto; overflow: clip; }
+.page { position: relative; overflow: clip; }
 .page::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(90deg, var(--grey) 1px, transparent 1px) var(--gutter) 0 / var(--col) 100%;
@@ -239,7 +239,7 @@ blockquote .outcome { margin-top: var(--s2); padding-left: var(--s2); border-lef
 @media (min-width: 901px) {
   :root { --col: calc((100% - 2 * var(--gutter)) / 4); --bar: 88px; }
   .split { grid-template-columns: 1fr 1fr; gap: var(--s5); }
-  .hero { min-height: clamp(680px, 100vh, 940px); }
+  .hero { min-height: clamp(680px, calc(100vh / var(--z, 1)), 940px); }
   .bar { width: var(--edge); gap: var(--s3); padding-right: var(--s3); }
   .brand { font-size: 19px; }
   .cta { padding: 0 var(--s4); }

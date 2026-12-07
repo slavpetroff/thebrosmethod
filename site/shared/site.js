@@ -1,7 +1,18 @@
 // One script for every look: the macro calculator, the contact form, the link back to the picker.
 // Hooks a look keeps: form#calc (gender, age, height, weight, activity) + #calc-out, form#contact + #contact-out.
 
-const ACTIVITY = { sedentary: 1.2, light: 1.375, moderate: 1.55, heavy: 1.725, athlete: 1.9 };
+// Screens wider than 1600 px: scale the whole page up so it fills the width, in proportion.
+// CSS cannot divide 100vw by a length in every browser yet; move this to CSS when it can.
+// --z lets a stylesheet divide a viewport height by the scale, so a hero still fits one screen.
+const fit = () => {
+  const z = Math.max(1, window.innerWidth / 1600);
+  document.documentElement.style.zoom = z;
+  document.documentElement.style.setProperty('--z', z);
+};
+fit();
+addEventListener('resize', fit);
+
+const ACTIVITY ={ sedentary: 1.2, light: 1.375, moderate: 1.55, heavy: 1.725, athlete: 1.9 };
 
 // Mifflin-St Jeor. Protein 2 g/kg, fat 25% of calories, carbohydrate the rest.
 function macros({ gender, age, height, weight, activity }) {

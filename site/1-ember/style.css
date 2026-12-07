@@ -36,7 +36,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); }
 [id] { scroll-margin-top: var(--s3); }
 
 .page {
-  max-width: 1440px; margin: 0 auto; overflow-x: clip;
+  overflow-x: clip;
   padding: clamp(12px, 3vw, 40px) clamp(12px, 3vw, 40px) 0;
   background: linear-gradient(180deg, #4a1d0d 0, rgba(74, 29, 13, 0) 420px);
 }
@@ -78,7 +78,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); }
 /* hero */
 .hero {
   position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column;
-  min-height: min(820px, 92vh); border-radius: var(--r-lg); padding: var(--s3);
+  min-height: min(820px, calc(92vh / var(--z, 1))); border-radius: var(--r-lg); padding: var(--s3);
   background:
     radial-gradient(60% 75% at 72% 66%, #9c3a13 0, #5a1f0a 42%, rgba(90, 31, 10, 0) 76%),
     linear-gradient(180deg, #1d0b06 0, #120603 55%, #3a1508 100%);

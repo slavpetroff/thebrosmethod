@@ -50,7 +50,7 @@ h3 { font-size: 26px; font-weight: 400; }
 .hero {
   position: relative; isolation: isolate; overflow: hidden;
   margin: 12px; border-radius: var(--radius);
-  min-height: min(880px, calc(100svh - 24px));
+  min-height: min(880px, calc(100svh / var(--z, 1) - 24px));
   display: flex; flex-direction: column; justify-content: space-between;
   padding: 14px var(--pad) var(--pad);
   background: var(--black); color: #fff;
