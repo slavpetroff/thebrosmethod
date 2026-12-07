@@ -1,5 +1,5 @@
 :root {
-  --ink: #0a0707; --paper: #fff; --grey: #e0e2e5; --hot: #d41907; --on-hot: #fff; --hot-text: #d41907; --hot-dark: #ff3b24;
+  --ink: #0a0707; --paper: #fff; --grey: #e0e2e5; --hot: #ff1a1a; --on-hot: #0a0707; --hot-text: #e00000; --hot-dark: #ff3030;
   --mute: #565960; --mute-d: #c3c6cb; --field: #1a1616;
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 40px; --s5: 64px; --s6: clamp(72px, 10vw, 136px);
   --gutter: clamp(20px, 4.5vw, 72px);
@@ -10,8 +10,8 @@
   --text: "Barlow", "Helvetica Neue", Arial, sans-serif;
 }
 /* Colour variants, set by ?c=green or ?c=orange */
-[data-c="green"] { --hot: #72b43b; --on-hot: #0a0707; --hot-text: #3a7a12; --hot-dark: #8fd44f; }
-[data-c="orange"] { --hot: #ff7a00; --on-hot: #0a0707; --hot-text: #b84e00; --hot-dark: #ff9326; }
+[data-c="green"] { --hot: #39ff14; --on-hot: #0a0707; --hot-text: #0e8f00; --hot-dark: #39ff14; }
+[data-c="orange"] { --hot: #ff5f00; --on-hot: #0a0707; --hot-text: #cc4400; --hot-dark: #ff6a00; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.55 var(--text); }

@@ -27,8 +27,8 @@ reference's brand, name or photos is copied.
 ## The colours of look 7
 
 The coach picked look 7. It now has three colour sets, chosen by the link:
-`7-stride/?c=green` (white, black, the logo green `#72b43b`), `7-stride/?c=orange`
-(white, black, orange `#ff7a00`) and `7-stride/` (the first orange-red). The four tokens
+`7-stride/?c=green` (white, black, neon green `#39ff14`), `7-stride/?c=orange`
+(white, black, neon orange `#ff5f00`) and `7-stride/` (neon red `#ff1a1a`). The four tokens
 `--hot`, `--on-hot`, `--hot-text`, `--hot-dark` in `site/7-stride/style.css` hold a set.
 
 ## The looks
