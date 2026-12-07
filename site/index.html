@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>The Bros Method — seven looks</title>
+<title>The Bros Method — pick the colour</title>
 <style>
   * { box-sizing: border-box; margin: 0; }
   body { background: #0a0a0a; color: #f2f2f2; font: 400 16px/1.5 system-ui, sans-serif; padding: clamp(24px, 6vw, 80px); }
@@ -19,6 +19,9 @@
   a:hover span:first-child, a:focus-visible span:first-child, a:hover small, a:focus-visible small { color: #0a0a0a; }
   strong { font-size: clamp(22px, 3.4vw, 40px); font-weight: 600; letter-spacing: -0.02em; display: block; line-height: 1.1; }
   small { color: #a8a8a8; font-size: 14px; }
+  h2 { max-width: 1100px; margin: 0 auto 16px; font-size: 18px; font-weight: 600; }
+  ol + h2 { margin-top: clamp(40px, 7vw, 88px); color: #a8a8a8; }
+  .dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #f2f2f2; }
   @media (max-width: 560px) { a { grid-template-columns: 32px 1fr; } a span:last-child { display: none; } }
   @media (prefers-reduced-motion: reduce) { a { transition: none; } }
 </style>
@@ -26,9 +29,15 @@
 <body>
 <header>
   <img src="shared/photos/andreevi-method.png" alt="The Bros Method">
-  <h1>Seven looks.<br>Pick one.</h1>
-  <p>The same home page, the same words and photos, in seven different designs. Open each one, then tell us the number you like.</p>
+  <h1>Stride.<br>Pick the colour.</h1>
+  <p>The same Stride page in three colours. Open each one, then tell us the colour you like.</p>
 </header>
+<ol>
+  <li><a href="7-stride/?c=green"><span class="dot" style="background:#72b43b"></span><div><strong>Stride — Green</strong><small>White, black and the green of the logo</small></div><span aria-hidden="true">→</span></a></li>
+  <li><a href="7-stride/?c=orange"><span class="dot" style="background:#ff7a00"></span><div><strong>Stride — Orange</strong><small>White, black and orange</small></div><span aria-hidden="true">→</span></a></li>
+  <li><a href="7-stride/"><span class="dot" style="background:#d41907"></span><div><strong>Stride — Red</strong><small>The first version, for comparison</small></div><span aria-hidden="true">→</span></a></li>
+</ol>
+<h2>All seven looks</h2>
 <ol>
   <li><a href="1-ember/"><span>01</span><div><strong>Ember</strong><small>Dark, warm orange glow, rounded</small></div><span aria-hidden="true">→</span></a></li>
   <li><a href="2-temple/"><span>02</span><div><strong>Temple</strong><small>Light grey, tall black letters</small></div><span aria-hidden="true">→</span></a></li>

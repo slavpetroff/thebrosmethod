@@ -24,6 +24,13 @@ reference's brand, name or photos is copied.
   Motion stops under `prefers-reduced-motion`.
 - Every look must differ from the other six at a glance: layout, type and colour.
 
+## The colours of look 7
+
+The coach picked look 7. It now has three colour sets, chosen by the link:
+`7-stride/?c=green` (white, black, the logo green `#72b43b`), `7-stride/?c=orange`
+(white, black, orange `#ff7a00`) and `7-stride/` (the first orange-red). The four tokens
+`--hot`, `--on-hot`, `--hot-text`, `--hot-dark` in `site/7-stride/style.css` hold a set.
+
 ## The looks
 
 | # | Folder | Reference | Colours | Type | The moves that make it |
