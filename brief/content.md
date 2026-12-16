@@ -139,3 +139,12 @@ GAIN MUSCLE METHOD / LEAN METHOD / ATHLETE METHOD) · Your Message *. Button: Se
 | `competition.jpg` | 800×650 | both brothers after a contest, a medal and a cup |
 | `experience.jpg` | 800×650 | both brothers in a side pose |
 | `transformation.jpg` | square 1440 | a before and an after of one man, side by side |
+
+## The full site
+
+The words of Diets, About, the two coach pages, Privacy and Terms come from the live site
+(thebrosmethod.com, December 2026) and sit in the pages of `site/final/`. The Bulgarian
+words sit in `site/final/bg.js`. The site gives the coach achievements in English only;
+their Bulgarian lines in `bg.js` (keys `x.dan.*`, `x.erik.*`) are our translation and
+need the coach's check. Four photos were added for these pages: `erik-diet-hero-1.jpg`,
+`shredprotocol.jpg`, `proteinoverload.jpg`, `leannmean.jpg`.

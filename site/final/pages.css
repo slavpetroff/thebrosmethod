@@ -1,0 +1,119 @@
+/* The parts the full site adds to the Stride look: menu, language, sub-pages. */
+html[lang="bg"]:not(.ready) body { visibility: hidden; }
+[hidden] { display: none !important; }
+
+/* Header: language button, phone menu */
+.lang {
+  padding: 7px 9px 6px; border: 1px solid currentColor; background: none; color: inherit; cursor: pointer;
+  font: 600 11px/1 var(--text); letter-spacing: .1em; transition: background .2s, color .2s;
+}
+.lang:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.cta { display: none; }
+.menu-btn, .sheet .close {
+  position: absolute; top: 0; right: 0; z-index: 3; height: var(--bar); padding: 0 var(--s3);
+  display: flex; align-items: center; gap: 12px; border: 0; background: var(--ink); color: #fff; cursor: pointer;
+  font: 600 11px/1.3 var(--text); letter-spacing: .1em; text-transform: uppercase;
+}
+.menu-btn i { width: 22px; height: 10px; border-block: 2px solid var(--hot-dark); }
+.sheet {
+  position: fixed; inset: 0; z-index: 50; overflow: auto; display: flex; flex-direction: column; gap: var(--s1);
+  padding: calc(var(--bar) + var(--s4)) var(--gutter) var(--s4); background: var(--ink); color: #fff;
+}
+.sheet > a { font: 400 clamp(44px, 12vw, 80px)/1 var(--display); text-transform: uppercase; }
+.sheet > a:hover, .sheet [aria-current] { color: var(--hot-dark); }
+.sheet .close { background: var(--hot); color: var(--on-hot); }
+.sheet .row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin-top: auto; padding-top: var(--s4); }
+.sheet .lang:hover { background: #fff; color: var(--ink); border-color: #fff; }
+
+/* Sub-page heroes */
+.h1-3 { font-size: 15vw; }
+.plain { min-height: 0 !important; border-bottom: 2px solid var(--ink); }
+.title { font: 400 clamp(56px, 9vw, 150px)/.88 var(--display); text-transform: uppercase; }
+
+/* Proof cards */
+.shot > p { margin-top: var(--s2); font-size: 15px; color: var(--mute); }
+
+/* Diet strategies */
+summary { display: inline-flex; margin-top: var(--s3); cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.dark .link { border-color: #fff; }
+.dark .link:hover { color: var(--hot-dark); border-color: var(--hot-dark); }
+details[open] summary .arr { transform: rotate(90deg); }
+.points { list-style: none; display: grid; gap: var(--s2); max-width: 36em; margin: var(--s3) 0 0; padding: 0; color: var(--mute-d); }
+.points li { padding-left: var(--s2); border-left: 2px solid var(--hot); }
+.points li:last-child { color: #fff; border-left-width: 6px; }
+
+/* Approved foods */
+.tabs { display: flex; flex-wrap: wrap; margin-top: var(--s5); }
+.tabs button {
+  flex: 1 1 200px; padding: 18px; border: 1px solid var(--ink); background: #fff; color: var(--ink); cursor: pointer;
+  font: 600 12px/1.3 var(--text); letter-spacing: .14em; text-transform: uppercase; transition: background .2s, color .2s;
+}
+.tabs [aria-selected="true"] { background: var(--ink); color: #fff; }
+.foods { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s3); margin: 0; padding: 0; border-bottom: 2px solid var(--ink); }
+.foods li { padding: var(--s3) 0 var(--s2); border-top: 1px solid var(--ink); font: 400 clamp(30px, 4vw, 64px)/1 var(--display); text-transform: uppercase; }
+.banned { margin: var(--s5) 0; padding: var(--s4); background: var(--ink); color: #fff; border-top: 6px solid var(--hot); }
+.banned h3 { font: 400 clamp(36px, 4vw, 60px)/1 var(--display); text-transform: uppercase; color: var(--hot-dark); }
+.banned ul { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s3) 0; padding: 0; }
+.banned li, .banned p { font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+.banned li { padding: 10px 14px 8px; border: 1px solid rgba(255, 255, 255, .55); text-decoration: line-through; }
+.banned p { color: var(--mute-d); }
+.join { display: grid; gap: var(--s2); justify-items: start; color: var(--mute); }
+
+/* Coach profile */
+.facts { list-style: none; counter-reset: f; margin: 0; padding: 0; }
+.facts li {
+  counter-increment: f; display: grid; grid-template-columns: minmax(72px, 1fr) 3fr; gap: var(--s3); align-items: baseline;
+  padding: var(--s4) 0; border-top: 1px solid rgba(255, 255, 255, .22); font-size: clamp(19px, 2vw, 28px); font-weight: 500; line-height: 1.35;
+}
+.facts li::before { content: "0" counter(f); font: 400 clamp(56px, 7vw, 104px)/.85 var(--display); color: var(--hot-dark); }
+.coach .link, .next { margin-top: var(--s3); }
+.coach > p:last-of-type { color: var(--mute); max-width: 34em; }
+
+/* Legal text */
+.prose h3 {
+  margin: var(--s5) 0 var(--s2); padding-top: var(--s3); border-top: 2px solid var(--ink);
+  font: 400 clamp(28px, 2.6vw, 40px)/1 var(--display); text-transform: uppercase;
+}
+.prose h3:first-of-type { margin-top: var(--s3); }
+.prose p, .prose li { color: var(--mute); max-width: 44em; }
+.prose p + p { margin-top: var(--s2); }
+.prose ul { margin: var(--s2) 0; padding-left: 1.2em; }
+.prose a, .legal a { border-bottom: 1px solid; }
+.prose a { color: var(--hot-text); }
+
+/* Calculator results: three goals */
+.goal { padding: var(--s3) 0; border-bottom: 1px solid rgba(255, 255, 255, .22); }
+.goal h3, .goal dt { font-weight: 600; font-size: 12px; line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; }
+.goal h3 { color: var(--hot-dark); }
+.goal strong { display: block; margin: var(--s1) 0; font: 400 clamp(44px, 4.5vw, 64px)/1 var(--display); }
+.goal small { font: 500 14px/1 var(--text); color: var(--mute-d); }
+.goal dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); }
+.goal dt { color: var(--mute-d); }
+.goal dd { font-size: 20px; font-weight: 600; }
+.upsell { display: grid; gap: var(--s2); justify-items: start; padding-top: var(--s3); color: var(--mute-d); }
+
+/* Contact extras */
+.check { display: flex; align-items: start; gap: 12px; }
+.check input { flex: none; width: 22px; height: 22px; min-height: 0; padding: 0; accent-color: var(--hot); }
+.check > span { font-size: 14px; font-weight: 400; line-height: 1.45; letter-spacing: 0; text-transform: none; }
+.footer h3 { margin: 0 0 var(--s2); font-weight: 600; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute-d); }
+.footer .cols { color: inherit; margin: 0; }
+.footer .nav { flex-direction: column; }
+
+/* Bulgarian: the letters are wider and the words longer */
+html[lang="bg"] h1 { font-size: 13vw; }
+html[lang="bg"] .h2 { font-size: clamp(44px, 6.4vw, 104px); }
+
+@media (min-width: 901px) {
+  .h1-3 { font-size: min(10vw, 160px); }
+  html[lang="bg"] h1 { font-size: min(9.4vw, 150px); }
+  html[lang="bg"] .h1-3 { font-size: min(8vw, 128px); }
+  .foods { grid-template-columns: repeat(3, 1fr); }
+  .sticky { position: sticky; top: var(--s4); align-self: start; }
+}
+
+@media (min-width: 1240px) {
+  .cta { display: flex; }
+  .menu-btn { display: none; }
+}

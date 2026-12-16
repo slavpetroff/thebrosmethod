@@ -33,6 +33,15 @@ The coach picked look 7. It now has three colour sets, chosen by the link:
 (white, black, neon orange `#ff5f00`) and `7-stride/` (neon red `#ff1a1a`). The four tokens
 `--hot`, `--on-hot`, `--hot-text`, `--hot-dark` in `site/7-stride/style.css` hold a set.
 
+## The full site
+
+The coach picked green. `site/final/` is look 7 in green, built out to replace the live site:
+`index.html`, `diets.html`, `about.html`, `dan.html`, `erik.html`, `privacy.html`, `terms.html`.
+Every page has the same header, phone menu and footer. The words come from the live site, in
+English and Bulgarian. An element carries `data-k` (text), `data-h` (markup) or `data-p`
+(placeholder) with a key into `bg.js`; `app.js` swaps the text when the language is Bulgarian.
+The contact form sends nothing yet. "Client login" and the plan buttons go to Trainerize.
+
 ## The looks
 
 | # | Folder | Reference | Colours | Type | The moves that make it |
