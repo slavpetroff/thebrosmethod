@@ -71,11 +71,11 @@ details[open] summary .arr { transform: rotate(90deg); }
 .coach > p:last-of-type { color: var(--mute); max-width: 34em; }
 
 /* Legal text */
-.prose h3 {
+.prose h2 {
   margin: var(--s5) 0 var(--s2); padding-top: var(--s3); border-top: 2px solid var(--ink);
   font: 400 clamp(28px, 2.6vw, 40px)/1 var(--display); text-transform: uppercase;
 }
-.prose h3:first-of-type { margin-top: var(--s3); }
+.prose h2:first-of-type { margin-top: var(--s3); }
 .prose p, .prose li { color: var(--mute); max-width: 44em; }
 .prose p + p { margin-top: var(--s2); }
 .prose ul { margin: var(--s2) 0; padding-left: 1.2em; }
